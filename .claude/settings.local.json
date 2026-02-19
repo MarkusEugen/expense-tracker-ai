@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node --version:*)",
+      "Bash(npm --version:*)",
+      "Bash(brew install:*)",
+      "Bash(git -C /usr/local/Homebrew/Library/Taps/homebrew/homebrew-core fetch --unshallow)",
+      "Bash(curl:*)",
+      "Bash(bash)"
+    ]
+  }
+}
